@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
     framePath: (index) => `new_frames/frame_${String(index).padStart(4, '0')}.jpg`,
     fps: 24,
     totalFrames: 121, // 1 to 121
-    eventDate: new Date('2026-12-26T20:00:00+02:00'),
+    eventDate: new Date('2026-12-25T20:00:00+02:00'),
     whatsappPhone: '201281752841', // Host WhatsApp number
     groomName: 'محمد',
     brideName: 'فاطمة',
@@ -511,8 +511,8 @@ document.addEventListener('DOMContentLoaded', () => {
       const title = 'حفل زفاف محمد & فاطمة';
       const description = 'يتشرف العروسان بدعوتكم لحضور حفل زفافهم المبارك';
       const location = 'قاعة جراند بالاس، الإسكندرية';
-      const start = '20261226T200000';
-      const end = '20261226T230000';
+      const start = '20261225T200000';
+      const end = '20261225T230000';
 
       const icsContent = [
         'BEGIN:VCALENDAR',
