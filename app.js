@@ -1,6 +1,6 @@
 /**
- * LUXURY ENGAGEMENT INVITATION — CINEMATIC GSAP SCRIPT
- * Ibrahim & Alaa Engagement Invitation
+ * LUXURY WEDDING INVITATION — CINEMATIC GSAP SCRIPT
+ * Mohamed & Fatma Wedding Invitation
  */
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -13,10 +13,10 @@ document.addEventListener('DOMContentLoaded', () => {
     framePath: (index) => `new_frames/frame_${String(index).padStart(4, '0')}.jpg`,
     fps: 24,
     totalFrames: 121, // 1 to 121
-    eventDate: new Date('2026-11-11T19:00:00+02:00'),
-    whatsappPhone: '201055602438', // Host WhatsApp number
-    groomName: 'اسم العريس',
-    brideName: 'اسم العروسة',
+    eventDate: new Date('2026-12-26T20:00:00+02:00'),
+    whatsappPhone: '201281752841', // Host WhatsApp number
+    groomName: 'محمد',
+    brideName: 'فاطمة',
   };
 
   const state = {
@@ -508,16 +508,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const calendarBtn = document.getElementById('add-to-calendar-btn');
   if (calendarBtn) {
     calendarBtn.addEventListener('click', () => {
-      const title = 'حفل خطوبة اسم العريس & اسم العروسة';
-      const description = 'يتشرف العروسان بدعوتكم لحضور حفل خطوبتهم المباركة';
-      const location = 'قاعة كريستال، الرأس السوداء، الإسكندرية';
-      const start = '20261111T190000';
-      const end = '20261111T233000';
+      const title = 'حفل زفاف محمد & فاطمة';
+      const description = 'يتشرف العروسان بدعوتكم لحضور حفل زفافهم المبارك';
+      const location = 'قاعة جراند بالاس، الإسكندرية';
+      const start = '20261226T200000';
+      const end = '20261226T230000';
 
       const icsContent = [
         'BEGIN:VCALENDAR',
         'VERSION:2.0',
-        'PRODID:-//Engagement Invitation//AR',
+        'PRODID:-//Wedding Invitation//AR',
         'BEGIN:VEVENT',
         `SUMMARY:${title}`,
         `DESCRIPTION:${description}`,
@@ -532,7 +532,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
       const link = document.createElement('a');
       link.href = window.URL.createObjectURL(blob);
-      link.setAttribute('download', 'seif-habiba-engagement.ics');
+      link.setAttribute('download', 'mohamed-fatma-wedding.ics');
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -571,7 +571,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const message = document.getElementById('guest-message').value.trim();
 
       const attendanceText = attendance === 'attending' ? '✅ بكل سرور سأحضر الحفل' : '🤍 أعتذر عن الحضور لظروف خاصة';
-      let waText = `*تأكيد حضور حفل خطوبة اسم العريس واسم العروسة 💍✨*\n\n`;
+      let waText = `*تأكيد حضور حفل زفاف محمد وفاطمة 💍✨*\n\n`;
       waText += `*الاسم:* ${name}\n`;
       waText += `*حالة الحضور:* ${attendanceText}\n`;
       if (attendance === 'attending') {
@@ -598,7 +598,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       // WhatsApp URL: official wa.me universal deep link
-      const phone = '201055602438';
+      const phone = CONFIG.whatsappPhone;
       const waUrl = `https://wa.me/${phone}?text=${encodeURIComponent(waText)}`;
 
       // Update the direct link button
@@ -623,8 +623,8 @@ document.addEventListener('DOMContentLoaded', () => {
     shareBtn.addEventListener('click', () => {
       if (navigator.share) {
         navigator.share({
-          title: 'دعوة خطوبة | اسم العريس & اسم العروسة',
-          text: 'يسعدنا ويشرفنا دعوتكم لحضور حفل خطوبتنا المباركة 💍✨',
+          title: 'دعوة فرح | محمد & فاطمة',
+          text: 'يسعدنا ويشرفنا دعوتكم لحضور حفل زفافنا المبارك 💍✨',
           url: window.location.href,
         }).catch(() => {});
       } else {
@@ -667,7 +667,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ==========================================
   // 12. LIVE REAL-TIME WISHES & BLESSINGS
   // ==========================================
-  const WISHES_STORAGE_KEY = 'wedding_wishes_seif_habiba';
+  const WISHES_STORAGE_KEY = 'wedding_wishes_mohamed_fatma';
   const wishesContainer = document.getElementById('wishes-container');
   const wishesCountEl = document.getElementById('live-wishes-count');
   const directWishForm = document.getElementById('direct-wish-form');

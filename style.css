@@ -1,5 +1,5 @@
 /* ==========================================================================
-   LUXURY ENGAGEMENT INVITATION — CINEMATIC GSAP EXPERIENCE
+   LUXURY WEDDING INVITATION — CINEMATIC GSAP EXPERIENCE
    Color Palette: Royal Burgundy, Warm Champagne, Imperial Gold, Velvet Black
    ========================================================================== */
 
@@ -38,7 +38,9 @@
 }
 
 /* Base Reset & Box Sizing */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -181,7 +183,9 @@ body {
 }
 
 @keyframes spin {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .loader-text {
@@ -265,8 +269,17 @@ body {
 }
 
 @keyframes pulse-ring {
-  0%, 100% { opacity: 0.3; transform: scale(0.98); }
-  50% { opacity: 0.85; transform: scale(1.03); }
+
+  0%,
+  100% {
+    opacity: 0.3;
+    transform: scale(0.98);
+  }
+
+  50% {
+    opacity: 0.85;
+    transform: scale(1.03);
+  }
 }
 
 .btn-shine {
@@ -282,8 +295,14 @@ body {
 }
 
 @keyframes shine-sweep {
-  0% { left: -150%; }
-  35%, 100% { left: 150%; }
+  0% {
+    left: -150%;
+  }
+
+  35%,
+  100% {
+    left: 150%;
+  }
 }
 
 .btn-icon {
@@ -294,10 +313,10 @@ body {
 }
 
 .btn-text-ar {
-  font-family: var(--font-arabic-heading);
+  font-family: 'Amiri', var(--font-arabic-heading);
   font-size: 1.25rem;
   font-weight: 700;
-  letter-spacing: 0.5px;
+  letter-spacing: 0;
   color: #fff9e6;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8), 0 0 12px var(--color-gold-glow);
 }
@@ -331,7 +350,7 @@ body {
 }
 
 /* ==========================================================================
-   SCENE 2: MAIN ENGAGEMENT INVITATION
+   SCENE 2: MAIN WEDDING INVITATION
    ========================================================================== */
 
 .main-invitation {
@@ -410,14 +429,34 @@ body {
   animation: soundBars 1.2s ease-in-out infinite alternate;
 }
 
-.sound-wave .bar:nth-child(1) { animation-delay: 0.1s; height: 40%; }
-.sound-wave .bar:nth-child(2) { animation-delay: 0.3s; height: 90%; }
-.sound-wave .bar:nth-child(3) { animation-delay: 0.5s; height: 60%; }
-.sound-wave .bar:nth-child(4) { animation-delay: 0.2s; height: 100%; }
+.sound-wave .bar:nth-child(1) {
+  animation-delay: 0.1s;
+  height: 40%;
+}
+
+.sound-wave .bar:nth-child(2) {
+  animation-delay: 0.3s;
+  height: 90%;
+}
+
+.sound-wave .bar:nth-child(3) {
+  animation-delay: 0.5s;
+  height: 60%;
+}
+
+.sound-wave .bar:nth-child(4) {
+  animation-delay: 0.2s;
+  height: 100%;
+}
 
 @keyframes soundBars {
-  0% { transform: scaleY(0.3); }
-  100% { transform: scaleY(1); }
+  0% {
+    transform: scaleY(0.3);
+  }
+
+  100% {
+    transform: scaleY(1);
+  }
 }
 
 .audio-toggle-btn .music-icon {
@@ -475,9 +514,10 @@ body {
 .header-monogram .diamond-frame span,
 .footer-monogram .diamond-frame span {
   transform: rotate(-45deg);
-  font-family: var(--font-arabic-heading);
-  font-size: 0.85rem;
+  font-family: 'Amiri', var(--font-arabic-heading);
+  font-size: 0.88rem;
   font-weight: 700;
+  line-height: 1;
   color: var(--color-gold-light);
   margin: 0 1px;
 }
@@ -546,8 +586,8 @@ body {
 }
 
 .monogram-diamond {
-  width: 58px;
-  height: 58px;
+  width: 60px;
+  height: 60px;
   border: 1.5px solid var(--color-gold-primary);
   transform: rotate(45deg);
   display: flex;
@@ -559,17 +599,19 @@ body {
 
 .monogram-diamond .m-letter {
   transform: rotate(-45deg);
-  font-family: var(--font-arabic-heading);
-  font-size: 1.3rem;
+  font-family: 'Amiri', var(--font-arabic-heading);
+  font-size: 1.35rem;
   font-weight: 700;
+  line-height: 1;
   color: var(--color-gold-light);
 }
 
 .monogram-diamond .m-sep {
   transform: rotate(-45deg);
   font-size: 0.9rem;
+  line-height: 1;
   color: var(--color-gold-primary);
-  opacity: 0.6;
+  opacity: 0.65;
   margin: 0 2px;
 }
 
@@ -577,50 +619,54 @@ body {
   font-family: var(--font-serif-luxury);
   font-size: 0.85rem;
   font-weight: 600;
-  letter-spacing: 4px;
+  letter-spacing: 3.5px;
   color: var(--color-gold-primary);
   text-transform: uppercase;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
 }
 
 .basmalah-text {
-  font-family: var(--font-arabic-heading);
-  font-size: 1.6rem;
+  font-family: 'Amiri', var(--font-arabic-heading);
+  font-size: 1.65rem;
   font-weight: 700;
+  letter-spacing: 0;
   color: #ffffff;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9), 0 0 15px rgba(255, 255, 255, 0.3);
 }
 
 .names-wrapper {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 16px;
-  margin-bottom: 22px;
+  gap: 12px;
+  margin-bottom: 20px;
 }
 
 .groom-name,
 .bride-name {
-  font-family: var(--font-arabic-heading);
-  font-size: 3.2rem;
-  font-weight: 800;
+  font-family: 'Amiri', var(--font-arabic-heading);
+  font-size: clamp(2.2rem, 7.5vw, 3.35rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0;
   color: #fffaf0;
   text-shadow: 0 4px 15px rgba(0, 0, 0, 0.9), 0 0 25px var(--color-gold-glow);
-  letter-spacing: 1px;
 }
 
 .ampersand-sign {
   font-family: var(--font-cursive);
-  font-size: 3.6rem;
+  font-size: 3.4rem;
+  line-height: 1;
   color: var(--color-gold-primary);
   text-shadow: 0 0 20px var(--color-gold-light);
-  transform: translateY(-4px);
+  transform: translateY(-2px);
 }
 
 .invitation-verse {
-  font-size: 1.15rem;
+  font-size: 1.12rem;
   font-weight: 400;
   line-height: 1.9;
   color: #f7ede2;
@@ -690,8 +736,15 @@ body {
 }
 
 @keyframes floatDown {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(8px); }
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(8px);
+  }
 }
 
 /* ==========================================================================
@@ -735,20 +788,20 @@ section {
 }
 
 /* ==========================================================================
-   SECTION 2: ENGAGED DAY & COUPLE CARD
+   SECTION 2: WEDDING DAY & COUPLE CARD
    ========================================================================== */
 
-.engaged-day-section {
+.wedding-day-section {
   background: linear-gradient(180deg, #0e0204 0%, var(--color-champagne-bg) 20%, var(--color-champagne-bg) 85%, #0e0204 100%);
   color: var(--color-text-dark);
 }
 
-.engaged-day-section .section-title {
+.wedding-day-section .section-title {
   color: var(--color-burgundy-rich);
   text-shadow: none;
 }
 
-.engaged-day-section .section-tag {
+.wedding-day-section .section-tag {
   color: var(--color-gold-metallic);
 }
 
@@ -1293,8 +1346,17 @@ section {
 }
 
 @keyframes pulseDot {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.4); opacity: 0.5; }
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.4);
+    opacity: 0.5;
+  }
 }
 
 .direct-wish-form {
@@ -1397,8 +1459,15 @@ section {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .wish-author {
@@ -1443,9 +1512,9 @@ section {
 }
 
 .footer-names {
-  font-family: var(--font-serif-luxury);
-  font-size: 0.9rem;
-  letter-spacing: 2px;
+  font-family: var(--font-arabic-body);
+  font-size: 0.95rem;
+  letter-spacing: 0;
   color: var(--color-text-muted);
 }
 
@@ -1486,7 +1555,7 @@ section {
   font-size: 0.95rem;
   color: var(--color-gold-light);
   opacity: 0.9;
-  letter-spacing: 0.2px;
+  letter-spacing: 0;
 }
 
 .request-actions {
@@ -1562,13 +1631,24 @@ section {
   transform: translateY(0) scale(1);
 }
 
-.delay-1 { transition-delay: 0.12s; }
-.delay-2 { transition-delay: 0.24s; }
-.delay-3 { transition-delay: 0.36s; }
+.delay-1 {
+  transition-delay: 0.12s;
+}
+
+.delay-2 {
+  transition-delay: 0.24s;
+}
+
+.delay-3 {
+  transition-delay: 0.36s;
+}
 
 /* Reduced Motion Fallback */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
